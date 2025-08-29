@@ -35,7 +35,7 @@ header {
     background-color: #111827;
 }
 
-#logo {
+.logo {
     color: white;
     padding: 40px;
     display: flex;
@@ -103,3 +103,13 @@ width: 164%;
     justify-content: space-around;
    }
    /* Fim de Comunidade*/
+
+   /* Inicio do Roda Pé*/
+.inline {
+display: flex;
+justify-content: space-between;
+margin: 40px;
+margin-top: 40px;
+border-top: 2px #393d43 solid;
+}
+   /* Fim do Roda Pé*/
